@@ -1,4 +1,6 @@
-dataset/
+dataset/*
+!dataset/my_data/
+!dataset/my_data/**
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
